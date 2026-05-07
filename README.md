@@ -49,3 +49,6 @@ OUTPUT:
 Example:
 Count: 1
 Count: 2
+
+#OUTPUT
+<img width="1600" height="1204" alt="Image" src="https://github.com/user-attachments/assets/b1f1db48-8ea8-42df-806c-a0cc607593c8" />
